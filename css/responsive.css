@@ -1,0 +1,335 @@
+/*==================================================
+1400px
+Large Desktop Refinements
+==================================================*/
+
+@media (max-width:1400px){
+
+section{
+    padding:85px 7%;
+}
+
+.hero-content{
+    max-width:820px;
+}
+
+.hero-content h1{
+    font-size:4.3rem;
+}
+
+.section-title h2{
+    font-size:2.9rem;
+}
+
+}
+/*==================================================
+1200px
+Laptop Layout
+==================================================*/
+
+@media (max-width:1200px){
+
+.navbar{
+    padding:16px 6%;
+}
+
+section{
+    padding:80px 6%;
+}
+
+.hero-content h1{
+    font-size:3.9rem;
+}
+
+.hero-content p{
+    font-size:1.1rem;
+}
+
+.logo img{
+    width:145px;
+}
+
+.whatsapp-btn{
+
+    padding:10px 18px;
+
+    font-size:.9rem;
+}
+
+.properties-grid,
+.why-grid,
+.locations-grid,
+.testimonials-grid,
+.corridor-grid{
+
+    gap:24px;
+}
+
+}
+/*==================================================
+992px
+Tablet
+==================================================*/
+
+@media (max-width:992px){
+
+section{
+    padding:75px 5%;
+}
+
+.hero{
+    min-height:90vh;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero-content h1{
+    font-size:3.2rem;
+}
+
+.hero-content p{
+    font-size:1rem;
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+}
+
+.hero-trust{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:14px;
+}
+
+.stats-grid,
+.properties-grid,
+.corridor-grid,
+.why-grid,
+.steps-grid,
+.locations-grid,
+.testimonials-grid{
+
+    grid-template-columns:repeat(2,1fr);
+}
+
+.footer-container{
+
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+/*==================================================
+768px
+Mobile
+==================================================*/
+
+@media (max-width:768px){
+
+.menu-toggle{
+    display:block;
+    z-index:2000;
+}
+
+.nav-links{
+
+    position:fixed;
+
+    top:0;
+
+    right:-100%;
+
+    width:280px;
+
+    height:100vh;
+
+    background:#081611;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:28px;
+
+    transition:.35s ease;
+
+    padding:40px;
+}
+
+.nav-links.active{
+
+    right:0;
+}
+
+.whatsapp-btn{
+    display:none;
+}
+
+.hero{
+
+    min-height:85vh;
+}
+
+.hero-content{
+
+    padding:0 12px;
+}
+
+.hero-content h1{
+
+    font-size:2.5rem;
+}
+
+.hero-content p{
+
+    font-size:.98rem;
+}
+
+.hero-trust{
+
+    flex-direction:column;
+
+    gap:12px;
+}
+
+.section-title h2{
+
+    font-size:2.2rem;
+}
+
+.stats-grid,
+.properties-grid,
+.corridor-grid,
+.why-grid,
+.steps-grid,
+.locations-grid,
+.testimonials-grid,
+.footer-container{
+
+    grid-template-columns:1fr;
+}
+
+.property-card,
+.why-card,
+.location-card,
+.testimonial-card{
+
+    border-radius:20px;
+}
+
+}
+/*==================================================
+480px
+Small Phones
+==================================================*/
+
+@media (max-width:480px){
+
+section{
+
+    padding:65px 20px;
+}
+
+.hero-content h1{
+
+    font-size:2rem;
+}
+
+.hero-content p{
+
+    font-size:.95rem;
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:100%;
+
+    text-align:center;
+}
+
+.section-title h2{
+
+    font-size:1.9rem;
+}
+
+.logo img{
+
+    width:70x;
+}
+}
+/*==================================================
+FEATURED PROPERTY RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.properties-grid{
+
+    grid-template-columns:1fr;
+
+    gap:25px;
+}
+
+.property-card img{
+
+    height:230px;
+}
+
+.property-content{
+
+    padding:22px;
+}
+
+.property-content h3{
+
+    font-size:1.3rem;
+}
+
+.property-info{
+
+    font-size:.9rem;
+}
+
+}
+/*==================================================
+PROPERTIES PAGE RESPONSIVE
+==================================================*/
+@media(max-width:768px){
+
+.property-hero{
+
+    min-height:60vh;
+}
+
+.property-hero h1{
+
+    font-size:2.4rem;
+}
+
+.property-hero p{
+
+    font-size:1rem;
+}
+
+}
